@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T23:49:42Z",
+  "updated": "2026-11-29T03:59:40Z",
   "quotes": {
     "dow": {
       "price": 50774.9414,
@@ -72,9 +72,9 @@
   },
   "weekend": {
     "nasdaq": {
-      "price": 26635.3,
-      "change": -54.6,
-      "pct": -0.2
+      "price": 26682.0,
+      "change": -7.9,
+      "pct": -0.03
     },
     "oil": {
       "price": 8280.4,
