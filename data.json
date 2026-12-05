@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T01:06:38Z",
+  "updated": "2026-12-05T08:58:49Z",
   "quotes": {
     "dow": {
       "price": 50760.7891,
@@ -12,14 +12,14 @@
       "pct": -1.4763
     },
     "nasdaq": {
-      "price": 26895.3867,
-      "change": -726.1133,
+      "price": 26895.3906,
+      "change": -726.1094,
       "pct": -2.6288
     },
     "russell": {
-      "price": 2772.9048,
-      "change": -5.9976,
-      "pct": -0.2158
+      "price": 2772.9099,
+      "change": -5.9924,
+      "pct": -0.2156
     },
     "vix": {
       "price": 21.67,
@@ -27,8 +27,8 @@
       "pct": 17.4526
     },
     "kospi": {
-      "price": 5241.55,
-      "change": -250.5101,
+      "price": 5241.5498,
+      "change": -250.5103,
       "pct": -4.5613
     },
     "kospi200": {
@@ -37,49 +37,49 @@
       "pct": -4.717
     },
     "gold": {
-      "price": 3820.1001,
-      "change": 122.5,
-      "pct": 3.313
+      "price": 3783.3,
+      "change": 85.7,
+      "pct": 2.3177
     },
     "silver": {
-      "price": 46.5,
-      "change": 2.095,
-      "pct": 4.7179
+      "price": 45.683,
+      "change": 1.278,
+      "pct": 2.8781
     },
     "copper": {
-      "price": 5.6765,
-      "change": 0.0995,
-      "pct": 1.7841
+      "price": 5.578,
+      "change": 0.001,
+      "pct": 0.0179
     },
     "wti": {
-      "price": 83.07,
-      "change": -0.5,
-      "pct": -0.5983
+      "price": 83.15,
+      "change": -0.42,
+      "pct": -0.5026
     },
     "brent": {
-      "price": 91.44,
-      "change": 2.09,
-      "pct": 2.3391
+      "price": 91.63,
+      "change": 2.28,
+      "pct": 2.5518
     },
     "natgas": {
-      "price": 3.553,
-      "change": -0.132,
-      "pct": -3.5821
+      "price": 3.584,
+      "change": -0.101,
+      "pct": -2.7408
     }
   },
   "fear_greed": {
-    "score": 49
+    "score": 48
   },
   "weekend": {
     "nasdaq": {
-      "price": 26636.4,
-      "change": -230.6,
-      "pct": -0.86
+      "price": 26780.0,
+      "change": -87.0,
+      "pct": -0.32
     },
     "oil": {
-      "price": 8219.6,
-      "change": -19.7,
-      "pct": -0.24
+      "price": 8225.6,
+      "change": -13.7,
+      "pct": -0.17
     }
   }
 }
