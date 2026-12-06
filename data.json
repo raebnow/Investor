@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T13:43:26Z",
+  "updated": "2026-12-06T21:30:45Z",
   "quotes": {
     "dow": {
       "price": 50760.7891,
@@ -38,7 +38,7 @@
     },
     "gold": {
       "price": 3783.3,
-      "change": 85.6999,
+      "change": 85.7,
       "pct": 2.3177
     },
     "silver": {
@@ -72,14 +72,14 @@
   },
   "weekend": {
     "nasdaq": {
-      "price": 26829.6,
-      "change": -37.4,
-      "pct": -0.14
+      "price": 26971.8,
+      "change": 107.3,
+      "pct": 0.4
     },
     "oil": {
-      "price": 8225.7,
-      "change": -13.6,
-      "pct": -0.16
+      "price": 8273.0,
+      "change": 33.7,
+      "pct": 0.41
     }
   }
 }
