@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T04:18:23Z",
+  "updated": "2026-12-06T13:43:26Z",
   "quotes": {
     "dow": {
       "price": 50760.7891,
@@ -38,18 +38,18 @@
     },
     "gold": {
       "price": 3783.3,
-      "change": 85.7,
+      "change": 85.6999,
       "pct": 2.3177
     },
     "silver": {
-      "price": 45.683,
-      "change": 1.278,
-      "pct": 2.8781
+      "price": 46.123,
+      "change": 1.718,
+      "pct": 3.8689
     },
     "copper": {
-      "price": 5.578,
-      "change": 0.001,
-      "pct": 0.0179
+      "price": 5.6555,
+      "change": 0.0785,
+      "pct": 1.4076
     },
     "wti": {
       "price": 83.15,
@@ -72,14 +72,14 @@
   },
   "weekend": {
     "nasdaq": {
-      "price": 26760.0,
-      "change": -107.0,
-      "pct": -0.4
+      "price": 26829.6,
+      "change": -37.4,
+      "pct": -0.14
     },
     "oil": {
-      "price": 8227.2,
-      "change": -12.1,
-      "pct": -0.15
+      "price": 8225.7,
+      "change": -13.6,
+      "pct": -0.16
     }
   }
 }
