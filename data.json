@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T21:15:20Z",
+  "updated": "2026-12-14T09:32:29Z",
   "quotes": {
     "dow": {
       "price": 48993.8789,
@@ -22,64 +22,64 @@
       "pct": -0.2657
     },
     "vix": {
-      "price": 23.25,
-      "change": -3.0,
-      "pct": -11.4286
+      "price": 22.79,
+      "change": -0.46,
+      "pct": -1.9785
     },
     "kospi": {
-      "price": 5064.3198,
-      "change": -306.3501,
-      "pct": -5.7041
+      "price": 5131.2402,
+      "change": 45.7202,
+      "pct": 0.899
     },
     "kospi200": {
-      "price": 776.22,
-      "change": -50.84,
-      "pct": -6.1471
+      "price": 785.42,
+      "change": 5.58,
+      "pct": 0.7155
     },
     "gold": {
-      "price": 3743.7,
-      "change": 71.2,
-      "pct": 1.9387
+      "price": 3714.2,
+      "change": -7.5,
+      "pct": -0.2015
     },
     "silver": {
-      "price": 43.682,
-      "change": 0.937,
-      "pct": 2.1921
+      "price": 42.96,
+      "change": -0.365,
+      "pct": -0.8425
     },
     "copper": {
-      "price": 5.464,
-      "change": -0.017,
-      "pct": -0.3102
+      "price": 5.396,
+      "change": -0.0285,
+      "pct": -0.5254
     },
     "wti": {
-      "price": 77.2,
-      "change": -2.61,
-      "pct": -3.2703
+      "price": 77.97,
+      "change": 0.01,
+      "pct": 0.0128
     },
     "brent": {
-      "price": 83.04,
-      "change": -5.01,
-      "pct": -5.69
+      "price": 83.86,
+      "change": -0.1,
+      "pct": -0.1191
     },
     "natgas": {
-      "price": 3.971,
-      "change": -0.064,
-      "pct": -1.5861
+      "price": 3.927,
+      "change": 0.012,
+      "pct": 0.3065
     }
   },
   "fear_greed": {
-    "score": 37
+    "score": 39
   },
   "weekend": {
     "nasdaq": {
-      "price": 26384.1,
-      "change": 76.5,
-      "pct": 0.29
+      "price": 26401.1,
+      "change": 93.5,
+      "pct": 0.36
     },
     "oil": {
-      "price": 7631.8,
-      "change": -0.2,
-      "pct": 0.0
+      "price": 7716.5,
+      "change": 84.5,
+      "pct": 1.11
     }
   }
 }
