@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T02:53:16Z",
+  "updated": "2026-12-16T13:53:09Z",
   "quotes": {
     "dow": {
       "price": 47713.5117,
@@ -12,74 +12,74 @@
       "pct": -1.3033
     },
     "nasdaq": {
-      "price": 25728.4785,
-      "change": -223.25,
-      "pct": -0.8603
+      "price": 25728.4805,
+      "change": -223.248,
+      "pct": -0.8602
     },
     "russell": {
-      "price": 2585.5518,
-      "change": -35.5227,
+      "price": 2585.55,
+      "change": -35.5244,
       "pct": -1.3553
     },
     "vix": {
-      "price": 25.4,
-      "change": 0.82,
-      "pct": 3.336
+      "price": 24.41,
+      "change": -0.97,
+      "pct": -3.8219
     },
     "kospi": {
-      "price": 4989.9302,
-      "change": 1.1504,
-      "pct": 0.0231
+      "price": 5039.6899,
+      "change": 50.9102,
+      "pct": 1.0205
     },
     "kospi200": {
-      "price": 762.67,
-      "change": 0.33,
-      "pct": 0.0433
+      "price": 771.85,
+      "change": 9.5099,
+      "pct": 1.2475
     },
     "gold": {
-      "price": 3706.1001,
-      "change": -18.7998,
-      "pct": -0.5047
+      "price": 3651.1001,
+      "change": -58.0999,
+      "pct": -1.5664
     },
     "silver": {
-      "price": 42.625,
-      "change": -0.05,
-      "pct": -0.1172
+      "price": 42.11,
+      "change": -0.755,
+      "pct": -1.7613
     },
     "copper": {
-      "price": 5.3275,
-      "change": 0.026,
-      "pct": 0.4904
+      "price": 5.312,
+      "change": -0.039,
+      "pct": -0.7288
     },
     "wti": {
-      "price": 76.42,
-      "change": -1.36,
-      "pct": -1.7485
+      "price": 78.07,
+      "change": 1.53,
+      "pct": 1.999
     },
     "brent": {
-      "price": 82.22,
-      "change": -2.73,
-      "pct": -3.2137
+      "price": 83.92,
+      "change": 1.53,
+      "pct": 1.857
     },
     "natgas": {
-      "price": 3.926,
-      "change": 0.023,
-      "pct": 0.5893
+      "price": 4.025,
+      "change": 0.14,
+      "pct": 3.6036
     }
   },
   "fear_greed": {
-    "score": 31
+    "error": "Expecting value: line 1 column 1 (char 0)"
   },
   "weekend": {
     "nasdaq": {
-      "price": 25803.4,
-      "change": 53.7,
-      "pct": 0.21
+      "price": 26030.0,
+      "change": 280.3,
+      "pct": 1.09
     },
     "oil": {
-      "price": 7597.5,
-      "change": 33.9,
-      "pct": 0.45
+      "price": 7745.0,
+      "change": 181.4,
+      "pct": 2.39
     }
   }
 }
