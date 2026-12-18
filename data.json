@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T02:17:43Z",
+  "updated": "2026-12-18T08:28:58Z",
   "quotes": {
     "dow": {
       "price": 48973.7891,
@@ -12,14 +12,14 @@
       "pct": 3.2526
     },
     "nasdaq": {
-      "price": 27406.2949,
-      "change": 1176.4707,
+      "price": 27406.2891,
+      "change": 1176.4648,
       "pct": 4.4852
     },
     "russell": {
-      "price": 2667.8628,
-      "change": 60.9629,
-      "pct": 2.3385
+      "price": 2667.8601,
+      "change": 60.9602,
+      "pct": 2.3384
     },
     "vix": {
       "price": 20.38,
@@ -27,59 +27,59 @@
       "pct": -14.1895
     },
     "kospi": {
-      "price": 5165.7002,
-      "change": 22.9302,
-      "pct": 0.4459
+      "price": 5150.48,
+      "change": 7.71,
+      "pct": 0.1499
     },
     "kospi200": {
-      "price": 793.37,
-      "change": 3.91,
-      "pct": 0.4953
+      "price": 790.88,
+      "change": 1.42,
+      "pct": 0.1799
     },
     "gold": {
-      "price": 3724.0,
-      "change": 28.7,
-      "pct": 0.7767
+      "price": 3689.8,
+      "change": -2.2,
+      "pct": -0.0596
     },
     "silver": {
-      "price": 43.425,
-      "change": 0.38,
-      "pct": 0.8828
+      "price": 42.915,
+      "change": -0.025,
+      "pct": -0.0582
     },
     "copper": {
-      "price": 5.479,
-      "change": 0.0625,
-      "pct": 1.1539
+      "price": 5.465,
+      "change": 0.0085,
+      "pct": 0.1558
     },
     "wti": {
-      "price": 80.66,
-      "change": 0.74,
-      "pct": 0.9259
+      "price": 80.37,
+      "change": -0.29,
+      "pct": -0.3595
     },
     "brent": {
-      "price": 87.57,
-      "change": 1.17,
-      "pct": 1.3542
+      "price": 87.1,
+      "change": -0.41,
+      "pct": -0.4685
     },
     "natgas": {
-      "price": 3.623,
-      "change": -0.31,
-      "pct": -7.882
+      "price": 3.585,
+      "change": -0.02,
+      "pct": -0.5548
     }
   },
   "fear_greed": {
-    "score": 48
+    "score": 51
   },
   "weekend": {
     "nasdaq": {
-      "price": 27144.9,
-      "change": -85.8,
-      "pct": -0.31
+      "price": 27187.2,
+      "change": -43.5,
+      "pct": -0.16
     },
     "oil": {
-      "price": 8059.7,
-      "change": 4.0,
-      "pct": 0.05
+      "price": 8039.3,
+      "change": -16.4,
+      "pct": -0.2
     }
   }
 }
