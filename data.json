@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T18:01:39Z",
+  "updated": "2026-12-19T21:09:51Z",
   "quotes": {
     "dow": {
       "price": 49574.6289,
@@ -68,17 +68,17 @@
     }
   },
   "fear_greed": {
-    "score": 64
+    "error": "Expecting value: line 1 column 1 (char 0)"
   },
   "weekend": {
     "nasdaq": {
-      "price": 27863.0,
-      "change": 46.4,
-      "pct": 0.17
+      "price": 27876.1,
+      "change": 59.5,
+      "pct": 0.21
     },
     "oil": {
-      "price": 8100.4,
-      "change": 3.4,
+      "price": 8100.5,
+      "change": 3.5,
       "pct": 0.04
     }
   }
