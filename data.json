@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T22:14:48Z",
+  "updated": "2026-12-21T01:19:32Z",
   "quotes": {
     "dow": {
       "price": 49574.6289,
@@ -27,44 +27,44 @@
       "pct": -14.7131
     },
     "kospi": {
-      "price": 5150.48,
-      "change": 7.71,
-      "pct": 0.1499
+      "price": 5175.9702,
+      "change": 53.8804,
+      "pct": 1.0519
     },
     "kospi200": {
-      "price": 790.88,
-      "change": 1.42,
-      "pct": 0.1799
+      "price": 793.55,
+      "change": 7.59,
+      "pct": 0.9657
     },
     "gold": {
-      "price": 3677.8999,
-      "change": -12.9001,
-      "pct": -0.3495
+      "price": 3693.8999,
+      "change": 16.0,
+      "pct": 0.435
     },
     "silver": {
-      "price": 43.139,
-      "change": 0.254,
-      "pct": 0.5923
+      "price": 43.715,
+      "change": 0.576,
+      "pct": 1.3352
     },
     "copper": {
-      "price": 5.45,
-      "change": -0.004,
-      "pct": -0.0733
+      "price": 5.5085,
+      "change": 0.0585,
+      "pct": 1.0734
     },
     "wti": {
-      "price": 80.69,
-      "change": 0.12,
-      "pct": 0.1489
+      "price": 80.96,
+      "change": 0.27,
+      "pct": 0.3346
     },
     "brent": {
-      "price": 87.8,
-      "change": 0.35,
-      "pct": 0.4002
+      "price": 88.02,
+      "change": 0.22,
+      "pct": 0.2506
     },
     "natgas": {
-      "price": 3.571,
-      "change": -0.041,
-      "pct": -1.1351
+      "price": 3.517,
+      "change": -0.054,
+      "pct": -1.5122
     }
   },
   "fear_greed": {
@@ -72,14 +72,14 @@
   },
   "weekend": {
     "nasdaq": {
-      "price": 27785.8,
-      "change": -33.3,
-      "pct": -0.12
+      "price": 27748.9,
+      "change": -70.2,
+      "pct": -0.25
     },
     "oil": {
-      "price": 8093.6,
-      "change": -3.4,
-      "pct": -0.04
+      "price": 8099.7,
+      "change": 2.7,
+      "pct": 0.03
     }
   }
 }
