@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T07:49:19Z",
+  "updated": "2026-12-27T14:52:45Z",
   "quotes": {
     "dow": {
       "price": 50539.1484,
@@ -72,12 +72,14 @@
   },
   "weekend": {
     "nasdaq": {
-      "error": "HTTPSConnectionPool(host='www.ig.com', port=443): Read timed out. (read timeout=10)"
+      "price": 27898.6,
+      "change": -24.3,
+      "pct": -0.09
     },
     "oil": {
-      "price": 8075.0,
-      "change": 33.7,
-      "pct": 0.42
+      "price": 8081.8,
+      "change": 40.5,
+      "pct": 0.5
     }
   }
 }
