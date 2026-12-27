@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T01:42:42Z",
+  "updated": "2026-12-27T07:49:19Z",
   "quotes": {
     "dow": {
       "price": 50539.1484,
@@ -37,34 +37,34 @@
       "pct": 0.5845
     },
     "gold": {
-      "price": 3646.7,
-      "change": -10.8,
-      "pct": -0.2953
+      "price": 3651.5,
+      "change": -6.0,
+      "pct": -0.164
     },
     "silver": {
-      "price": 42.424,
-      "change": -0.046,
-      "pct": -0.1083
+      "price": 42.81,
+      "change": 0.34,
+      "pct": 0.8006
     },
     "copper": {
-      "price": 5.455,
-      "change": -0.0575,
-      "pct": -1.0431
+      "price": 5.5125,
+      "change": 0.0,
+      "pct": 0.0
     },
     "wti": {
-      "price": 80.93,
-      "change": 0.09,
-      "pct": 0.1113
+      "price": 80.63,
+      "change": -0.21,
+      "pct": -0.2598
     },
     "brent": {
-      "price": 90.8,
-      "change": 3.01,
-      "pct": 3.4286
+      "price": 87.94,
+      "change": 0.15,
+      "pct": 0.1709
     },
     "natgas": {
-      "price": 3.444,
-      "change": 0.29,
-      "pct": 9.1947
+      "price": 3.126,
+      "change": -0.028,
+      "pct": -0.8878
     }
   },
   "fear_greed": {
@@ -72,14 +72,12 @@
   },
   "weekend": {
     "nasdaq": {
-      "price": 27888.4,
-      "change": -34.5,
-      "pct": -0.12
+      "error": "HTTPSConnectionPool(host='www.ig.com', port=443): Read timed out. (read timeout=10)"
     },
     "oil": {
-      "price": 8079.6,
-      "change": 38.3,
-      "pct": 0.48
+      "price": 8075.0,
+      "change": 33.7,
+      "pct": 0.42
     }
   }
 }
