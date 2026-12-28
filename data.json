@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T02:45:25Z",
+  "updated": "2026-12-28T10:27:08Z",
   "quotes": {
     "dow": {
       "price": 50539.1484,
@@ -22,64 +22,64 @@
       "pct": 0.4713
     },
     "vix": {
-      "price": 14.82,
-      "change": -0.86,
-      "pct": -5.4847
+      "price": 17.11,
+      "change": 2.29,
+      "pct": 15.4521
     },
     "kospi": {
-      "price": 5189.9502,
-      "change": -72.1099,
-      "pct": -1.3704
+      "price": 5139.0898,
+      "change": -122.9702,
+      "pct": -2.3369
     },
     "kospi200": {
-      "price": 792.9,
-      "change": -13.6,
-      "pct": -1.6863
+      "price": 784.95,
+      "change": -21.55,
+      "pct": -2.672
     },
     "gold": {
-      "price": 3615.6001,
-      "change": -31.0999,
-      "pct": -0.8528
+      "price": 3614.2,
+      "change": -14.4001,
+      "pct": -0.3969
     },
     "silver": {
-      "price": 42.175,
-      "change": -0.578,
-      "pct": -1.3519
+      "price": 41.96,
+      "change": -0.41,
+      "pct": -0.9677
     },
     "copper": {
-      "price": 5.478,
-      "change": -0.0355,
-      "pct": -0.6439
+      "price": 5.4785,
+      "change": -0.0155,
+      "pct": -0.2821
     },
     "wti": {
-      "price": 80.95,
-      "change": 0.02,
-      "pct": 0.0247
+      "price": 81.16,
+      "change": 0.12,
+      "pct": 0.1481
     },
     "brent": {
-      "price": 88.2,
-      "change": -0.02,
-      "pct": -0.0227
+      "price": 88.52,
+      "change": 0.31,
+      "pct": 0.3514
     },
     "natgas": {
-      "price": 2.971,
-      "change": -0.154,
-      "pct": -4.928
+      "price": 2.899,
+      "change": -0.064,
+      "pct": -2.16
     }
   },
   "fear_greed": {
-    "score": 70
+    "score": 58
   },
   "weekend": {
     "nasdaq": {
-      "price": 27840.8,
-      "change": -82.1,
-      "pct": -0.29
+      "price": 27733.7,
+      "change": -189.2,
+      "pct": -0.68
     },
     "oil": {
-      "price": 8077.7,
-      "change": 36.4,
-      "pct": 0.45
+      "price": 8080.9,
+      "change": 39.6,
+      "pct": 0.49
     }
   }
 }
