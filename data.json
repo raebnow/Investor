@@ -1,34 +1,34 @@
 {
-  "updated": "2026-12-29T11:37:26Z",
+  "updated": "2026-12-29T19:07:04Z",
   "quotes": {
     "dow": {
-      "price": 50481.9219,
-      "change": -57.2266,
-      "pct": -0.1132
+      "price": 50426.2305,
+      "change": -56.0195,
+      "pct": -0.111
     },
     "sp500": {
-      "price": 7418.9702,
-      "change": -11.96,
-      "pct": -0.1609
+      "price": 7386.7998,
+      "change": -32.4204,
+      "pct": -0.437
     },
     "nasdaq": {
-      "price": 27924.6309,
-      "change": -78.8809,
-      "pct": -0.2817
+      "price": 27747.0527,
+      "change": -180.8633,
+      "pct": -0.6476
     },
     "russell": {
-      "price": 2692.1899,
-      "change": -9.2068,
-      "pct": -0.3408
+      "price": 2679.2051,
+      "change": -13.2996,
+      "pct": -0.4939
     },
     "vix": {
-      "price": 16.04,
-      "change": 0.61,
-      "pct": 3.9533
+      "price": 15.9,
+      "change": 0.47,
+      "pct": 3.046
     },
     "kospi": {
-      "price": 5238.4399,
-      "change": 101.9199,
+      "price": 5238.44,
+      "change": 101.92,
       "pct": 1.9842
     },
     "kospi200": {
@@ -37,49 +37,49 @@
       "pct": 1.9468
     },
     "gold": {
-      "price": 3604.3,
-      "change": -14.3,
-      "pct": -0.3952
+      "price": 3559.8999,
+      "change": -58.7002,
+      "pct": -1.6222
     },
     "silver": {
-      "price": 42.635,
-      "change": -0.05,
-      "pct": -0.1171
+      "price": 41.37,
+      "change": -1.315,
+      "pct": -3.0807
     },
     "copper": {
-      "price": 5.4925,
-      "change": 0.0,
-      "pct": 0.0
+      "price": 5.4295,
+      "change": -0.063,
+      "pct": -1.147
     },
     "wti": {
-      "price": 80.25,
-      "change": -0.65,
-      "pct": -0.8035
+      "price": 78.96,
+      "change": -1.94,
+      "pct": -2.398
     },
     "brent": {
-      "price": 88.44,
-      "change": -0.56,
-      "pct": -0.6292
+      "price": 87.21,
+      "change": -1.79,
+      "pct": -2.0112
     },
     "natgas": {
-      "price": 2.758,
-      "change": 0.016,
-      "pct": 0.5835
+      "price": 2.762,
+      "change": 0.02,
+      "pct": 0.7294
     }
   },
   "fear_greed": {
-    "score": 62
+    "score": 60
   },
   "weekend": {
     "nasdaq": {
-      "price": 27816.6,
-      "change": -102.4,
-      "pct": -0.37
+      "price": 27730.0,
+      "change": -189.0,
+      "pct": -0.68
     },
     "oil": {
-      "price": 7975.3,
-      "change": 8.0,
-      "pct": 0.1
+      "price": 7875.4,
+      "change": -91.9,
+      "pct": -1.15
     }
   }
 }
