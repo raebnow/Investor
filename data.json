@@ -1,30 +1,30 @@
 {
-  "updated": "2026-12-31T08:39:19Z",
+  "updated": "2026-12-31T16:46:29Z",
   "quotes": {
     "dow": {
-      "price": 49962.5117,
-      "change": -491.8984,
-      "pct": -0.9749
+      "price": 49421.4688,
+      "change": -541.4805,
+      "pct": -1.0838
     },
     "sp500": {
-      "price": 7331.4399,
-      "change": -61.9399,
-      "pct": -0.8378
+      "price": 7246.1899,
+      "change": -85.3301,
+      "pct": -1.1639
     },
     "nasdaq": {
-      "price": 27555.1797,
-      "change": -200.8105,
-      "pct": -0.7235
+      "price": 27151.8691,
+      "change": -400.0801,
+      "pct": -1.4521
     },
     "russell": {
-      "price": 2645.1799,
-      "change": -40.9292,
-      "pct": -1.5237
+      "price": 2610.1074,
+      "change": -35.3955,
+      "pct": -1.338
     },
     "vix": {
-      "price": 17.58,
-      "change": 0.77,
-      "pct": 4.5806
+      "price": 18.76,
+      "change": 1.95,
+      "pct": 11.6002
     },
     "kospi": {
       "price": 5177.7998,
@@ -56,18 +56,14 @@
     }
   },
   "fear_greed": {
-    "score": 52
+    "score": 49
   },
   "weekend": {
     "nasdaq": {
-      "price": 27413.6,
-      "change": -110.9,
-      "pct": -0.4
+      "error": "IG 403 Forbidden"
     },
     "oil": {
-      "price": 7983.2,
-      "change": 382.8,
-      "pct": 5.03
+      "error": "IG 403 Forbidden"
     }
   }
 }
