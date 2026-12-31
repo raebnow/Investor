@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T21:15:47Z",
+  "updated": "2026-12-31T01:45:36Z",
   "quotes": {
     "dow": {
       "price": 49962.5117,
@@ -17,14 +17,14 @@
       "pct": -0.7235
     },
     "russell": {
-      "price": 2645.1733,
-      "change": -40.9358,
-      "pct": -1.524
+      "price": 2645.1746,
+      "change": -40.9346,
+      "pct": -1.5239
     },
     "vix": {
-      "price": 16.88,
-      "change": 1.33,
-      "pct": 8.553
+      "price": 16.82,
+      "change": 1.27,
+      "pct": 8.1672
     },
     "kospi": {
       "price": 5177.8,
@@ -60,14 +60,14 @@
   },
   "weekend": {
     "nasdaq": {
-      "price": 27524.2,
-      "change": -199.8,
-      "pct": -0.72
+      "price": 27520.6,
+      "change": -3.9,
+      "pct": -0.01
     },
     "oil": {
-      "price": 7683.1,
-      "change": 82.7,
-      "pct": 1.09
+      "price": 7830.7,
+      "change": 230.3,
+      "pct": 3.02
     }
   }
 }
